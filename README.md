@@ -1,9 +1,19 @@
-# Task Inference Beyond Least Squares in Behavioral Foundation Models
+<h1 align="center">
+  Task Inference Beyond Least Squares<br>
+  in Behavioral Foundation Models
+</h1>
 
-🎉 **Accepted to ICLR 2027.**<br>
-[Paper link.](https://arxiv.org/abs/2610.05350)
+<p align="center">
+  <br>
+  <img src="assets/teaser.png" width="94%" alt="OLS and BLS reward reconstruction and policy behavior across low- and high-reward states">
+  <br><br>
+</p>
 
-[`bls_optimize()`](bls.py#L19) refines the task vector while keeping the pretrained policy fixed.
+<p align="center">🎉 <strong>Accepted to ICLR 2027.</strong></p>
+
+<p align="center"><a href="https://arxiv.org/abs/2610.05350">Paper link.</a></p>
+
+<br>
 
 ## Set Up the Environment
 
@@ -14,15 +24,17 @@ uv python install 3.11
 uv sync --locked
 export MUJOCO_GL=egl OMP_NUM_THREADS=1
 
-# Install the separate JAX environment for the goal-conditioned reinforcement learning baseline.
+# Set up JAX for the goal-conditioned reinforcement learning baseline.
 uv sync --directory gcrl --locked
 ```
 
 ## Run the Experiments
 
+[`bls_optimize()`](bls.py#L19) refines the task vector while keeping the pretrained policy fixed.
+
 Follow steps 1–4 to run all experiments, or try the [single-task AntMaze example](#antmaze-example).
 
-**1. Prepare the datasets and pretrained checkpoints**
+### 1. Prepare the datasets and pretrained checkpoints
 
 Run all four commands once.
 
@@ -33,16 +45,16 @@ uv run python run.py prepare state
 # Download the RGB versions of the same nine datasets.
 uv run python run.py prepare pixels
 
-# Replay ExORL RND actions to build training buffers for four DeepMind Control domains.
+# Replay ExORL RND actions to build buffers for four DeepMind Control domains.
 uv run python run.py prepare dmc
 
-# Download five pretrained Meta Motivo policies and their inference buffers for HumEnv.
+# Download five pretrained Meta Motivo policies and buffers for HumEnv.
 uv run python run.py prepare humenv
 ```
 
 **For HumEnv goal reaching only**, follow the [HumEnv instructions](https://github.com/facebookresearch/humenv/tree/main/data_preparation) to generate target poses from licensed SMPL and AMASS data. Copy `goal_poses/goals.json` to `data/goals.json` before running `goal`.
 
-**2. Train the policies**
+### 2. Train the policies
 
 This command trains all OGBench and DeepMind Control policies in [experiments.json](experiments.json) from scratch and saves them in `checkpoints/`.
 
@@ -50,36 +62,38 @@ This command trains all OGBench and DeepMind Control policies in [experiments.js
 uv run python run.py train
 ```
 
-**3. Run task inference and evaluation**
+### 3. Run task inference and evaluation
 
 Run all seven commands. The first compares BLS with ordinary least squares (OLS) using the checkpoints from step 2.
 
 The runner reuses completed evaluations when the settings and checkpoints match. Otherwise, it replaces the previous JSON file after the new evaluation succeeds.
 
 ```bash
-# Evaluate all OGBench and DeepMind Control tasks, including the HILP dimension study.
+# Evaluate OGBench and DeepMind Control, including the HILP dimension study.
 uv run python run.py evaluate
 
 # Compare BLS with ReLA, LoLA and ZOL on OGBench state tasks.
 uv run python run.py baselines
 
-# Train goal-conditioned GCIVL policies for comparison with HILP on OGBench.
+# Train GCIVL policies for comparison with HILP on OGBench.
 uv run python run.py gcrl
 
-# Evaluate OLS and weighted regression as starting points for BLS on 45 HumEnv reward tasks.
+# Compare OLS and weighted regression initializations for BLS
+# on 45 HumEnv reward tasks.
 uv run python run.py reward
 
 # Evaluate how closely each HumEnv policy matches 50 target poses.
 uv run python run.py goal
 
-# Vary the regularization strength for HILP on OGBench and DeepMind Control.
+# Vary HILP regularization on OGBench and DeepMind Control.
 uv run python run.py lambda
 
-# Vary the fraction of high-reward samples treated as goals for TD-JEPA on DeepMind Control.
+# Vary the share of high-reward samples used as goals
+# for TD-JEPA on DeepMind Control.
 uv run python run.py threshold
 ```
 
-**4. Summarize the results**
+### 4. Summarize the results
 
 Once all evaluations finish, generate CSV summaries in `results/`.
 
@@ -89,7 +103,7 @@ cat results/ogbench.csv
 cat results/dmc.csv
 ```
 
-**Run individual benchmarks**
+### Run individual benchmarks
 
 Skip `train` if you already have the required checkpoints.
 
@@ -129,7 +143,7 @@ uv run python report.py dimensions
 
 <a id="antmaze-example"></a>
 
-**Run BLS on a single AntMaze task**
+### Run BLS on a single AntMaze task
 
 Train a HILP policy on state observations from the medium AntMaze navigation dataset, then evaluate the first navigation task.
 
