@@ -3,15 +3,15 @@
   in Behavioral Foundation Models
 </h1>
 
+<p align="center"><a href="https://arxiv.org/abs/2610.05350">Paper link.</a></p>
+
 <p align="center">
   <br>
   <img src="assets/teaser.png" width="94%" alt="OLS and BLS reward reconstruction and policy behavior across low- and high-reward states">
   <br><br>
 </p>
 
-<p align="center">🎉 <strong>Accepted to ICLR 2027.</strong></p>
-
-<p align="center"><a href="https://arxiv.org/abs/2610.05350">Paper link.</a></p>
+🎉 **Accepted to ICLR 2027.**
 
 <br>
 
