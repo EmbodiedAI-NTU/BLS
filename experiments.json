@@ -1,0 +1,2486 @@
+{"runs": {
+  "dimensions/hilp/100": {"domain": "antmaze-medium-navigate-v0", "agent": "dimensions/hilp/dim-100", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "dimensions/hilp/1000": {"domain": "antmaze-medium-navigate-v0", "agent": "dimensions/hilp/dim-1000", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "dimensions/hilp/200": {"domain": "antmaze-medium-navigate-v0", "agent": "dimensions/hilp/dim-200", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "dimensions/hilp/25": {"domain": "antmaze-medium-navigate-v0", "agent": "dimensions/hilp/dim-25", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "dimensions/hilp/500": {"domain": "antmaze-medium-navigate-v0", "agent": "dimensions/hilp/dim-500", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "dmc/fb/cheetah": {"domain": "cheetah", "agent": "dmc/fb/cheetah+quadruped+walker", "buffer_type": "dict", "episodes": 5000, "steps": 1000000},
+  "dmc/fb/pointmass": {"domain": "pointmass", "agent": "dmc/fb/pointmass", "buffer_type": "dict", "episodes": 5000, "steps": 1000000},
+  "dmc/fb/quadruped": {"domain": "quadruped", "agent": "dmc/fb/cheetah+quadruped+walker", "buffer_type": "dict", "episodes": 5000, "steps": 1000000},
+  "dmc/fb/walker": {"domain": "walker", "agent": "dmc/fb/cheetah+quadruped+walker", "buffer_type": "dict", "episodes": 5000, "steps": 1000000},
+  "dmc/hilp/cheetah": {"domain": "cheetah", "agent": "dmc/hilp/cheetah", "buffer_type": "parallel", "episodes": 5000, "steps": 1000000},
+  "dmc/hilp/pointmass": {"domain": "pointmass", "agent": "dmc/hilp/pointmass", "buffer_type": "parallel", "episodes": 5000, "steps": 750000},
+  "dmc/hilp/quadruped": {"domain": "quadruped", "agent": "dmc/hilp/quadruped+walker", "buffer_type": "parallel", "episodes": 5000, "steps": 500000},
+  "dmc/hilp/walker": {"domain": "walker", "agent": "dmc/hilp/quadruped+walker", "buffer_type": "parallel", "episodes": 5000, "steps": 500000},
+  "dmc/icvf/cheetah": {"domain": "cheetah", "agent": "dmc/icvf/cheetah", "buffer_type": "parallel", "episodes": 5000, "steps": 500000},
+  "dmc/icvf/pointmass": {"domain": "pointmass", "agent": "dmc/icvf/pointmass", "buffer_type": "parallel", "episodes": 5000, "steps": 1000000},
+  "dmc/icvf/quadruped": {"domain": "quadruped", "agent": "dmc/icvf/quadruped+walker", "buffer_type": "parallel", "episodes": 5000, "steps": 1000000},
+  "dmc/icvf/walker": {"domain": "walker", "agent": "dmc/icvf/quadruped+walker", "buffer_type": "parallel", "episodes": 5000, "steps": 1000000},
+  "dmc/tdjepa/cheetah": {"domain": "cheetah", "agent": "dmc/tdjepa/cheetah+walker", "buffer_type": "dict", "episodes": 5000, "steps": 1000000},
+  "dmc/tdjepa/pointmass": {"domain": "pointmass", "agent": "dmc/tdjepa/pointmass", "buffer_type": "dict", "episodes": 5000, "steps": 1250000},
+  "dmc/tdjepa/quadruped": {"domain": "quadruped", "agent": "dmc/tdjepa/quadruped", "buffer_type": "dict", "episodes": 5000, "steps": 250000},
+  "dmc/tdjepa/walker": {"domain": "walker", "agent": "dmc/tdjepa/cheetah+walker", "buffer_type": "dict", "episodes": 5000, "steps": 1000000},
+  "pixels/fb/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "pixels/fb/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 250000},
+  "pixels/fb/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "pixels/fb/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 500000},
+  "pixels/fb/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "pixels/fb/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 250000},
+  "pixels/fb/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "pixels/fb/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 500000},
+  "pixels/fb/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "pixels/fb/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 500000},
+  "pixels/fb/cube-double": {"domain": "cube-double-play-v0", "agent": "pixels/fb/cube-double+cube-single+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/fb/cube-single": {"domain": "cube-single-play-v0", "agent": "pixels/fb/cube-double+cube-single+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/fb/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "pixels/fb/puzzle-3x3", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/fb/scene": {"domain": "scene-play-v0", "agent": "pixels/fb/cube-double+cube-single+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/hilp/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "pixels/hilp/antmaze-ln+mn+ms", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/hilp/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "pixels/hilp/antmaze-ls", "buffer_type": "parallel", "episodes": 1000, "steps": 500000},
+  "pixels/hilp/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "pixels/hilp/antmaze-me", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/hilp/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "pixels/hilp/antmaze-ln+mn+ms", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/hilp/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "pixels/hilp/antmaze-ln+mn+ms", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/hilp/cube-double": {"domain": "cube-double-play-v0", "agent": "pixels/hilp/cube-double", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/hilp/cube-single": {"domain": "cube-single-play-v0", "agent": "pixels/hilp/cube-single", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/hilp/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "pixels/hilp/puzzle-3x3+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 500000},
+  "pixels/hilp/scene": {"domain": "scene-play-v0", "agent": "pixels/hilp/puzzle-3x3+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 250000},
+  "pixels/icvf/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "pixels/icvf/antmaze-ln+ls+mn", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/icvf/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "pixels/icvf/antmaze-ln+ls+mn", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/icvf/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "pixels/icvf/antmaze-me", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/icvf/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "pixels/icvf/antmaze-ln+ls+mn", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/icvf/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "pixels/icvf/antmaze-ms", "buffer_type": "parallel", "episodes": 1000, "steps": 500000},
+  "pixels/icvf/cube-double": {"domain": "cube-double-play-v0", "agent": "pixels/icvf/cube-double+cube-single", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/icvf/cube-single": {"domain": "cube-single-play-v0", "agent": "pixels/icvf/cube-double+cube-single", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/icvf/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "pixels/icvf/puzzle-3x3+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/icvf/scene": {"domain": "scene-play-v0", "agent": "pixels/icvf/puzzle-3x3+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/laplacian/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "pixels/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/laplacian/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "pixels/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/laplacian/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "pixels/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/laplacian/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "pixels/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/laplacian/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "pixels/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/laplacian/cube-double": {"domain": "cube-double-play-v0", "agent": "pixels/laplacian/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/laplacian/cube-single": {"domain": "cube-single-play-v0", "agent": "pixels/laplacian/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/laplacian/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "pixels/laplacian/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/laplacian/scene": {"domain": "scene-play-v0", "agent": "pixels/laplacian/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/tdjepa/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "pixels/tdjepa/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/tdjepa/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "pixels/tdjepa/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/tdjepa/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "pixels/tdjepa/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/tdjepa/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "pixels/tdjepa/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 500000},
+  "pixels/tdjepa/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "pixels/tdjepa/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/tdjepa/cube-double": {"domain": "cube-double-play-v0", "agent": "pixels/tdjepa/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/tdjepa/cube-single": {"domain": "cube-single-play-v0", "agent": "pixels/tdjepa/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/tdjepa/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "pixels/tdjepa/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "pixels/tdjepa/scene": {"domain": "scene-play-v0", "agent": "pixels/tdjepa/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 750000},
+  "state/fb/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "state/fb/antmaze", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/fb/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "state/fb/antmaze", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/fb/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "state/fb/antmaze", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/fb/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "state/fb/antmaze", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/fb/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "state/fb/antmaze", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/fb/cube-double": {"domain": "cube-double-play-v0", "agent": "state/fb/cube-double+puzzle-3x3+scene", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/fb/cube-single": {"domain": "cube-single-play-v0", "agent": "state/fb/cube-single", "buffer_type": "dict", "episodes": 1000, "steps": 500000},
+  "state/fb/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "state/fb/cube-double+puzzle-3x3+scene", "buffer_type": "dict", "episodes": 1000, "steps": 500000},
+  "state/fb/scene": {"domain": "scene-play-v0", "agent": "state/fb/cube-double+puzzle-3x3+scene", "buffer_type": "dict", "episodes": 1000, "steps": 500000},
+  "state/hilp/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "state/hilp/antmaze-ln+me+mn", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/hilp/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "state/hilp/antmaze-ls", "buffer_type": "parallel", "episodes": 1000, "steps": 250000},
+  "state/hilp/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "state/hilp/antmaze-ln+me+mn", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/hilp/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "state/hilp/antmaze-ln+me+mn", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/hilp/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "state/hilp/antmaze-ms", "buffer_type": "parallel", "episodes": 1000, "steps": 500000},
+  "state/hilp/cube-double": {"domain": "cube-double-play-v0", "agent": "state/hilp/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/hilp/cube-single": {"domain": "cube-single-play-v0", "agent": "state/hilp/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/hilp/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "state/hilp/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 250000},
+  "state/hilp/scene": {"domain": "scene-play-v0", "agent": "state/hilp/manipulation", "buffer_type": "parallel", "episodes": 1000, "steps": 500000},
+  "state/icvf/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "state/icvf/antmaze-ln+ms", "buffer_type": "parallel", "episodes": 1000, "steps": 750000},
+  "state/icvf/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "state/icvf/antmaze-ls+me+mn", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/icvf/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "state/icvf/antmaze-ls+me+mn", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/icvf/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "state/icvf/antmaze-ls+me+mn", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/icvf/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "state/icvf/antmaze-ln+ms", "buffer_type": "parallel", "episodes": 1000, "steps": 250000},
+  "state/icvf/cube-double": {"domain": "cube-double-play-v0", "agent": "state/icvf/cube-double+cube-single", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/icvf/cube-single": {"domain": "cube-single-play-v0", "agent": "state/icvf/cube-double+cube-single", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/icvf/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "state/icvf/puzzle-3x3+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 250000},
+  "state/icvf/scene": {"domain": "scene-play-v0", "agent": "state/icvf/puzzle-3x3+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 250000},
+  "state/laplacian/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "state/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/laplacian/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "state/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/laplacian/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "state/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/laplacian/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "state/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/laplacian/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "state/laplacian/antmaze", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/laplacian/cube-double": {"domain": "cube-double-play-v0", "agent": "state/laplacian/cube-double+puzzle-3x3+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 750000},
+  "state/laplacian/cube-single": {"domain": "cube-single-play-v0", "agent": "state/laplacian/cube-single", "buffer_type": "parallel", "episodes": 1000, "steps": 1000000},
+  "state/laplacian/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "state/laplacian/cube-double+puzzle-3x3+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 750000},
+  "state/laplacian/scene": {"domain": "scene-play-v0", "agent": "state/laplacian/cube-double+puzzle-3x3+scene", "buffer_type": "parallel", "episodes": 1000, "steps": 250000},
+  "state/tdjepa/antmaze-ln": {"domain": "antmaze-large-navigate-v0", "agent": "state/tdjepa/antmaze-ln+ls+mn", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/tdjepa/antmaze-ls": {"domain": "antmaze-large-stitch-v0", "agent": "state/tdjepa/antmaze-ln+ls+mn", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/tdjepa/antmaze-me": {"domain": "antmaze-medium-explore-v0", "agent": "state/tdjepa/antmaze-me+ms", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/tdjepa/antmaze-mn": {"domain": "antmaze-medium-navigate-v0", "agent": "state/tdjepa/antmaze-ln+ls+mn", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/tdjepa/antmaze-ms": {"domain": "antmaze-medium-stitch-v0", "agent": "state/tdjepa/antmaze-me+ms", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/tdjepa/cube-double": {"domain": "cube-double-play-v0", "agent": "state/tdjepa/manipulation", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/tdjepa/cube-single": {"domain": "cube-single-play-v0", "agent": "state/tdjepa/manipulation", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/tdjepa/puzzle-3x3": {"domain": "puzzle-3x3-play-v0", "agent": "state/tdjepa/manipulation", "buffer_type": "dict", "episodes": 1000, "steps": 1000000},
+  "state/tdjepa/scene": {"domain": "scene-play-v0", "agent": "state/tdjepa/manipulation", "buffer_type": "dict", "episodes": 1000, "steps": 1000000}
+},
+"agents": {
+  "dimensions/hilp/dim-100": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "dimensions/hilp/dim-1000": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 1000,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "dimensions/hilp/dim-200": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 200,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "dimensions/hilp/dim-25": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 25,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "dimensions/hilp/dim-500": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 500,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "dmc/fb/cheetah+quadruped+walker": {
+    "name": "FBAgent",
+    "model": {
+      "name": "FBModel",
+      "archi": {
+        "name": "FBModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      }
+    },
+    "train": {
+      "name": "FBAgentTrainConfig",
+      "f_target_tau": 0.001,
+      "b_target_tau": 0.001,
+      "discount": 0.98
+    },
+    "compile": true
+  },
+  "dmc/fb/pointmass": {
+    "name": "FBAgent",
+    "model": {
+      "name": "FBModel",
+      "archi": {
+        "name": "FBModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      }
+    },
+    "train": {
+      "name": "FBAgentTrainConfig",
+      "lr_actor": 1e-06,
+      "f_target_tau": 0.001,
+      "b_target_tau": 0.001
+    },
+    "compile": true
+  },
+  "dmc/hilp/cheetah": {
+    "name": "HilpAgent",
+    "model": {
+      "name": "HilpModel",
+      "archi": {
+        "name": "SFModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "features": {
+          "name": "BackwardArchi",
+          "norm": false
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      },
+      "center_features": true
+    },
+    "train": {
+      "name": "HilpAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.001,
+      "features_target_tau": 0.001,
+      "discount": 0.98,
+      "prob_random_goal": 0.375
+    },
+    "compile": true
+  },
+  "dmc/hilp/pointmass": {
+    "name": "HilpAgent",
+    "model": {
+      "name": "HilpModel",
+      "archi": {
+        "name": "SFModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "features": {
+          "name": "BackwardArchi",
+          "norm": false
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      },
+      "center_features": true
+    },
+    "train": {
+      "name": "HilpAgentTrainConfig",
+      "lr_actor": 1e-06,
+      "sf_target_tau": 0.001,
+      "features_target_tau": 0.001,
+      "prob_random_goal": 0.5
+    },
+    "compile": true
+  },
+  "dmc/hilp/quadruped+walker": {
+    "name": "HilpAgent",
+    "model": {
+      "name": "HilpModel",
+      "archi": {
+        "name": "SFModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "features": {
+          "name": "BackwardArchi",
+          "norm": false
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      },
+      "center_features": true
+    },
+    "train": {
+      "name": "HilpAgentTrainConfig",
+      "sf_target_tau": 0.001,
+      "features_target_tau": 0.001,
+      "discount": 0.98,
+      "prob_random_goal": 0.375
+    },
+    "compile": true
+  },
+  "dmc/icvf/cheetah": {
+    "name": "ICVFAgent",
+    "model": {
+      "name": "ICVFModel",
+      "archi": {
+        "name": "ICVFModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      }
+    },
+    "train": {
+      "name": "ICVFAgentTrainConfig",
+      "sf_target_tau": 0.001,
+      "features_target_tau": 0.001,
+      "discount": 0.98,
+      "prob_random_goal": 0.5
+    },
+    "compile": true
+  },
+  "dmc/icvf/pointmass": {
+    "name": "ICVFAgent",
+    "model": {
+      "name": "ICVFModel",
+      "archi": {
+        "name": "ICVFModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      }
+    },
+    "train": {
+      "name": "ICVFAgentTrainConfig",
+      "lr_actor": 1e-06,
+      "sf_target_tau": 0.001,
+      "features_target_tau": 0.001,
+      "prob_random_goal": 0.2
+    },
+    "compile": true
+  },
+  "dmc/icvf/quadruped+walker": {
+    "name": "ICVFAgent",
+    "model": {
+      "name": "ICVFModel",
+      "archi": {
+        "name": "ICVFModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      }
+    },
+    "train": {
+      "name": "ICVFAgentTrainConfig",
+      "sf_target_tau": 0.001,
+      "features_target_tau": 0.001,
+      "discount": 0.98,
+      "prob_random_goal": 0.2
+    },
+    "compile": true
+  },
+  "dmc/tdjepa/cheetah+walker": {
+    "name": "TDJEPAAgent",
+    "model": {
+      "name": "TDJEPAModel",
+      "archi": {
+        "name": "TDJEPAModelArchiConfig",
+        "phi_dim": 256,
+        "phi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      }
+    },
+    "train": {
+      "name": "TDJEPAAgentTrainConfig",
+      "encoder_target_tau": 0.001,
+      "predictor_target_tau": 0.001,
+      "phi_ortho_coef": 0.1
+    },
+    "compile": true
+  },
+  "dmc/tdjepa/pointmass": {
+    "name": "TDJEPAAgent",
+    "model": {
+      "name": "TDJEPAModel",
+      "archi": {
+        "name": "TDJEPAModelArchiConfig",
+        "phi_dim": 256,
+        "phi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      }
+    },
+    "train": {
+      "name": "TDJEPAAgentTrainConfig",
+      "lr_psi": 1e-05,
+      "lr_actor": 1e-06,
+      "encoder_target_tau": 0.001,
+      "predictor_target_tau": 0.001,
+      "phi_ortho_coef": 0.1,
+      "discount": 0.99
+    },
+    "compile": true
+  },
+  "dmc/tdjepa/quadruped": {
+    "name": "TDJEPAAgent",
+    "model": {
+      "name": "TDJEPAModel",
+      "archi": {
+        "name": "TDJEPAModelArchiConfig",
+        "phi_dim": 256,
+        "phi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_layers": 0
+        }
+      }
+    },
+    "train": {
+      "name": "TDJEPAAgentTrainConfig",
+      "lr_psi": 1e-05,
+      "encoder_target_tau": 0.001,
+      "predictor_target_tau": 0.001,
+      "phi_ortho_coef": 0.1
+    },
+    "compile": true
+  },
+  "pixels/fb/antmaze": {
+    "name": "FBFlowBCAgent",
+    "model": {
+      "name": "FBFlowBCModel",
+      "archi": {
+        "name": "FBFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "f": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "b": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "FBFlowBCAgentTrainConfig",
+      "f_target_tau": 0.005,
+      "b_target_tau": 0.005,
+      "ortho_coef": 100.0,
+      "batch_size": 256,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "pixels/fb/cube-double+cube-single+scene": {
+    "name": "FBFlowBCAgent",
+    "model": {
+      "name": "FBFlowBCModel",
+      "archi": {
+        "name": "FBFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "f": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "b": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "FBFlowBCAgentTrainConfig",
+      "f_target_tau": 0.005,
+      "b_target_tau": 0.005,
+      "ortho_coef": 100.0,
+      "batch_size": 256,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "pixels/fb/puzzle-3x3": {
+    "name": "FBFlowBCAgent",
+    "model": {
+      "name": "FBFlowBCModel",
+      "archi": {
+        "name": "FBFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "f": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "b": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "FBFlowBCAgentTrainConfig",
+      "lr_b": 1e-05,
+      "f_target_tau": 0.005,
+      "b_target_tau": 0.005,
+      "ortho_coef": 100.0,
+      "batch_size": 256,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "pixels/hilp/antmaze-ln+mn+ms": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.5,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "pixels/hilp/antmaze-ls": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "pixels/hilp/antmaze-me": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "pixels/hilp/cube-double": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "pixels/hilp/cube-single": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.5,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "pixels/hilp/puzzle-3x3+scene": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "pixels/icvf/antmaze-ln+ls+mn": {
+    "name": "ICVFFlowBCAgent",
+    "model": {
+      "name": "ICVFFlowBCModel",
+      "archi": {
+        "name": "ICVFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "t": {
+          "name": "ICVFForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "ICVFFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.5,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "pixels/icvf/antmaze-me": {
+    "name": "ICVFFlowBCAgent",
+    "model": {
+      "name": "ICVFFlowBCModel",
+      "archi": {
+        "name": "ICVFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "t": {
+          "name": "ICVFForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "ICVFFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "pixels/icvf/antmaze-ms": {
+    "name": "ICVFFlowBCAgent",
+    "model": {
+      "name": "ICVFFlowBCModel",
+      "archi": {
+        "name": "ICVFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "t": {
+          "name": "ICVFForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "ICVFFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "pixels/icvf/cube-double+cube-single": {
+    "name": "ICVFFlowBCAgent",
+    "model": {
+      "name": "ICVFFlowBCModel",
+      "archi": {
+        "name": "ICVFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "t": {
+          "name": "ICVFForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "ICVFFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.5,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "pixels/icvf/puzzle-3x3+scene": {
+    "name": "ICVFFlowBCAgent",
+    "model": {
+      "name": "ICVFFlowBCModel",
+      "archi": {
+        "name": "ICVFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "t": {
+          "name": "ICVFForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "ICVFFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.5,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "pixels/laplacian/antmaze": {
+    "name": "LaplacianFlowBCAgent",
+    "model": {
+      "name": "SFFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "LaplacianFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "pixels/laplacian/manipulation": {
+    "name": "LaplacianFlowBCAgent",
+    "model": {
+      "name": "SFFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 256,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "LaplacianFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "pixels/tdjepa/antmaze": {
+    "name": "TDJEPAFlowBCAgent",
+    "model": {
+      "name": "TDJEPAFlowBCModel",
+      "archi": {
+        "name": "TDJEPAFlowBCModelArchiConfig",
+        "phi_dim": 256,
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "phi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "psi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "phi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "psi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_use_full_encoder": false
+    },
+    "train": {
+      "name": "TDJEPAFlowBCAgentTrainConfig",
+      "psi_ortho_coef": 0.1,
+      "batch_size": 256,
+      "discount": 0.99,
+      "bc_coeff": 0.3,
+      "scale_train_goals": true
+    },
+    "compile": true
+  },
+  "pixels/tdjepa/manipulation": {
+    "name": "TDJEPAFlowBCAgent",
+    "model": {
+      "name": "TDJEPAFlowBCModel",
+      "archi": {
+        "name": "TDJEPAFlowBCModelArchiConfig",
+        "phi_dim": 256,
+        "rgb_encoder": {
+          "name": "drq",
+          "feature_dim": 256
+        },
+        "augmentator": {
+          "name": "random_shifts",
+          "pad": 2
+        },
+        "phi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "psi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "phi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 0
+        },
+        "psi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "obs_normalizer": {
+        "name": "RGBNormalizerConfig"
+      },
+      "actor_use_full_encoder": false
+    },
+    "train": {
+      "name": "TDJEPAFlowBCAgentTrainConfig",
+      "batch_size": 256,
+      "discount": 0.99,
+      "bc_coeff": 3.0,
+      "scale_train_goals": true
+    },
+    "compile": true
+  },
+  "state/fb/antmaze": {
+    "name": "FBFlowBCAgent",
+    "model": {
+      "name": "FBFlowBCModel",
+      "archi": {
+        "name": "FBFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "f": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "b": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "FBFlowBCAgentTrainConfig",
+      "f_target_tau": 0.005,
+      "b_target_tau": 0.005,
+      "ortho_coef": 100.0,
+      "batch_size": 256,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "state/fb/cube-double+puzzle-3x3+scene": {
+    "name": "FBFlowBCAgent",
+    "model": {
+      "name": "FBFlowBCModel",
+      "archi": {
+        "name": "FBFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "f": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "b": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "FBFlowBCAgentTrainConfig",
+      "f_target_tau": 0.005,
+      "b_target_tau": 0.005,
+      "ortho_coef": 100.0,
+      "batch_size": 256,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "state/fb/cube-single": {
+    "name": "FBFlowBCAgent",
+    "model": {
+      "name": "FBFlowBCModel",
+      "archi": {
+        "name": "FBFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "f": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "b": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "FBFlowBCAgentTrainConfig",
+      "f_target_tau": 0.005,
+      "b_target_tau": 0.005,
+      "ortho_coef": 1000.0,
+      "batch_size": 256,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "state/hilp/antmaze-ln+me+mn": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "state/hilp/antmaze-ls": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.5,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "state/hilp/antmaze-ms": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.5,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "state/hilp/manipulation": {
+    "name": "HilpFlowBCAgent",
+    "model": {
+      "name": "HilpFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4,
+          "norm": false
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "center_features": true,
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "HilpFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "state/icvf/antmaze-ln+ms": {
+    "name": "ICVFFlowBCAgent",
+    "model": {
+      "name": "ICVFFlowBCModel",
+      "archi": {
+        "name": "ICVFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "t": {
+          "name": "ICVFForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "ICVFFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "state/icvf/antmaze-ls+me+mn": {
+    "name": "ICVFFlowBCAgent",
+    "model": {
+      "name": "ICVFFlowBCModel",
+      "archi": {
+        "name": "ICVFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "t": {
+          "name": "ICVFForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "ICVFFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "state/icvf/cube-double+cube-single": {
+    "name": "ICVFFlowBCAgent",
+    "model": {
+      "name": "ICVFFlowBCModel",
+      "archi": {
+        "name": "ICVFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "t": {
+          "name": "ICVFForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "ICVFFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "state/icvf/puzzle-3x3+scene": {
+    "name": "ICVFFlowBCAgent",
+    "model": {
+      "name": "ICVFFlowBCModel",
+      "archi": {
+        "name": "ICVFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "t": {
+          "name": "ICVFForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "ICVFFlowBCAgentTrainConfig",
+      "lr_features": 1e-05,
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "prob_random_goal": 0.375,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "state/laplacian/antmaze": {
+    "name": "LaplacianFlowBCAgent",
+    "model": {
+      "name": "SFFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "LaplacianFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "bc_coeff": 0.3
+    },
+    "compile": true
+  },
+  "state/laplacian/cube-double+puzzle-3x3+scene": {
+    "name": "LaplacianFlowBCAgent",
+    "model": {
+      "name": "SFFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "LaplacianFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "bc_coeff": 3.0,
+      "ortho_coef": 0.0
+    },
+    "compile": true
+  },
+  "state/laplacian/cube-single": {
+    "name": "LaplacianFlowBCAgent",
+    "model": {
+      "name": "SFFlowBCModel",
+      "archi": {
+        "name": "SFFlowBCModelArchiConfig",
+        "L_dim": 50,
+        "z_dim": 50,
+        "successor_features": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "features": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "left_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_encode_obs": false
+    },
+    "train": {
+      "name": "LaplacianFlowBCAgentTrainConfig",
+      "sf_target_tau": 0.005,
+      "batch_size": 256,
+      "bc_coeff": 3.0
+    },
+    "compile": true
+  },
+  "state/tdjepa/antmaze-ln+ls+mn": {
+    "name": "TDJEPAFlowBCAgent",
+    "model": {
+      "name": "TDJEPAFlowBCModel",
+      "archi": {
+        "name": "TDJEPAFlowBCModelArchiConfig",
+        "phi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "psi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "phi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "psi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_use_full_encoder": false
+    },
+    "train": {
+      "name": "TDJEPAFlowBCAgentTrainConfig",
+      "psi_ortho_coef": 0.1,
+      "batch_size": 256,
+      "discount": 0.99,
+      "bc_coeff": 0.3,
+      "scale_train_goals": true
+    },
+    "compile": true
+  },
+  "state/tdjepa/antmaze-me+ms": {
+    "name": "TDJEPAFlowBCAgent",
+    "model": {
+      "name": "TDJEPAFlowBCModel",
+      "archi": {
+        "name": "TDJEPAFlowBCModelArchiConfig",
+        "phi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "psi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "phi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "psi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_use_full_encoder": false
+    },
+    "train": {
+      "name": "TDJEPAFlowBCAgentTrainConfig",
+      "batch_size": 256,
+      "discount": 0.99,
+      "bc_coeff": 0.3,
+      "scale_train_goals": true
+    },
+    "compile": true
+  },
+  "state/tdjepa/manipulation": {
+    "name": "TDJEPAFlowBCAgent",
+    "model": {
+      "name": "TDJEPAFlowBCModel",
+      "archi": {
+        "name": "TDJEPAFlowBCModelArchiConfig",
+        "phi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "psi_predictor": {
+          "name": "ForwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "phi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "psi_mlp_encoder": {
+          "name": "BackwardArchi",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        },
+        "actor": {
+          "name": "noise_conditioned_actor",
+          "hidden_dim": 512,
+          "hidden_layers": 2
+        },
+        "actor_vf": {
+          "name": "SimpleVectorFieldArchiConfig",
+          "hidden_dim": 512,
+          "hidden_layers": 4
+        }
+      },
+      "actor_use_full_encoder": false
+    },
+    "train": {
+      "name": "TDJEPAFlowBCAgentTrainConfig",
+      "batch_size": 256,
+      "discount": 0.99,
+      "bc_coeff": 3.0,
+      "scale_train_goals": true
+    },
+    "compile": true
+  }
+}
+}

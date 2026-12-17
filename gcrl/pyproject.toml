@@ -1,0 +1,14 @@
+[project]
+name = "gcrl"
+version = "0.1.0"
+requires-python = "==3.11.*"
+dependencies = [
+    "distrax==0.1.8",
+    "flax==0.12.7",
+    "jax[cuda12]==0.10.1",
+    "ml-collections==1.1.0",
+    "numpy==2.4.6",
+    "ogbench==1.2.1",
+    "optax==0.2.8",
+    "tqdm",
+]
