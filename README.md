@@ -1,6 +1,6 @@
-# BLS
+# Task Inference Beyond Least Squares in Behavioral Foundation Models
 
-Official implementation of "Task Inference Beyond Least Squares in Behavioral Foundation Models".
+Official implementation.
 
 🎉 Accepted to ICLR 2027.
 
