@@ -157,3 +157,18 @@ cat results/example.json
 ```
 
 The `ls` and `bls` fields in `results/example.json` give the success rates for OLS and BLS.
+
+## Citation
+
+```bibtex
+@misc{tu2026taskinferencesquaresbehavioral,
+  title={Task Inference Beyond Least Squares in Behavioral Foundation Models},
+  author={Kuan-Hsun Tu and Chien-Sheng Chiang and Hsin-Wei Chen
+          and Ping-Chun Hsieh and Tsung-Wei Ke},
+  year={2026},
+  eprint={2610.05350},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2610.05350},
+}
+```
