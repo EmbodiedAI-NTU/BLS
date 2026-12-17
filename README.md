@@ -3,7 +3,7 @@
   in Behavioral Foundation Models
 </h1>
 
-<p align="center"><a href="https://arxiv.org/abs/2610.05350">Paper link.</a></p>
+<h3 align="center"><a href="https://arxiv.org/abs/2610.05350">Paper</a></h3>
 
 <p align="center">
   <br>
@@ -12,8 +12,6 @@
 </p>
 
 🎉 **Accepted to ICLR 2027.**
-
-<br>
 
 ## Set Up the Environment
 
