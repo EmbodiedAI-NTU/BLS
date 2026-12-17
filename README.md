@@ -1,6 +1,6 @@
 # Task Inference Beyond Least Squares in Behavioral Foundation Models
 
-🎉 Accepted to ICLR 2027.
+🎉 **Accepted to ICLR 2027.** [Paper link.](https://arxiv.org/abs/2610.05350)
 
 [`bls_optimize()`](bls.py#L19) refines the task vector while keeping the pretrained policy fixed.
 
